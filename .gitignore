@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# sbt / Scala build outputs
+target/
+project/target/
+
+# Metals / Bloop / BSP
+.bloop/
+.bsp/
+.metals/
+
+# Logs
+*.log
+
+# Accidental nested repo folder
+church-presenter/
